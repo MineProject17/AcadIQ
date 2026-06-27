@@ -1,0 +1,6 @@
+{
+  "name": "LogiPulse",
+  "description": "NVIDIA RAPIDS & Google Cloud BigQuery powered real-time supply chain risk prediction and route optimization intelligence platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
